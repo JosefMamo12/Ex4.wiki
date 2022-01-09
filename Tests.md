@@ -1,4 +1,3 @@
-## Main Tests
 * Note Need to import Junit 5 to run the tests.
 
 `DirectedWeightedGraphTested` is a class which include inside the NodeData objects, EdgeData objects and the GeoLocation objects,
