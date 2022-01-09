@@ -5,7 +5,7 @@
 * [Main Algorithms](https://github.com/JosefMamo12/Ex4/wiki/Main-Algorithms)
 * Classes
 * [Tests](https://github.com/JosefMamo12/Ex4/wiki/Tests) 
-* GUI
+* [GUI](https://github.com/JosefMamo12/Ex4/wiki/GUI)
 * [YouTube Clip](https://github.com/JosefMamo12/Ex4/wiki/YouTube-Clip)
 
 
