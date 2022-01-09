@@ -1,3 +1,13 @@
+## Device Specifications
+
+* Processor	 Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz   2.59 GHz
+* Installed RAM	 16.0 GB (15.9 GB usable)
+
+
+***
+
+
+
 * Note the results may change depend on the computer.
 
 | Case | Moves | Grade |
