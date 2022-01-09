@@ -1,4 +1,10 @@
 
+## Table of contents
+* Main Algorithms
+* Classes
+* Tests 
+* GUI
+* YouTube Clip
 
 
 
