@@ -1,4 +1,4 @@
-
+[YouTube Video](https://github.com/JosefMamo12/Ex4/wiki/YouTube-Clip)
 ## Table of contents
 
 * [Results](https://github.com/JosefMamo12/Ex4/wiki/Results)
@@ -6,7 +6,7 @@
 * Classes
 * Tests 
 * GUI
-* YouTube Clip
+* [YouTube Clip](https://github.com/JosefMamo12/Ex4/wiki/YouTube-Clip)
 
 
 
@@ -16,4 +16,4 @@
 
 ### Clip of how to run and execute
 
-## [YouTube](https://youtu.be/n8h_7lhBrug)
+
